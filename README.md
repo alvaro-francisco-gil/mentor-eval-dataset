@@ -31,6 +31,8 @@ MentorEval is a multilingual benchmark dataset designed to evaluate automated sy
 
 **GitHub Repository**: [https://github.com/alvaro-francisco-gil/mentor-eval](https://github.com/alvaro-francisco-gil/mentor-eval)
 
+**Master's thesis**: [MentorEval: the largest benchmark for automated student grading](https://hdl.handle.net/20.500.14468/31689) (UNED, 2025)
+
 ## Dataset Summary
 
 MentorEval contains **57,444 student responses** across **6 different datasets** from **3 languages** (English, Portuguese, and Arabic), covering various educational levels and assessment types. The dataset is designed for research in automated essay scoring (AES) and automatic short answer grading (ASAG).
@@ -120,6 +122,14 @@ This dataset is designed for:
 If you use this dataset, please cite the original datasets and this unified version:
 
 ```bibtex
+@mastersthesis{gil2025mentoreval,
+  title={MentorEval: the largest benchmark for automated student grading},
+  author={Álvaro Francisco Gil},
+  school={Universidad Nacional de Educación a Distancia (UNED)},
+  year={2025},
+  url={https://hdl.handle.net/20.500.14468/31689}
+}
+
 @dataset{mentoreval,
   title={MentorEval: A Multilingual Benchmark for Educational Assessment},
   author={Álvaro Francisco Gil},
